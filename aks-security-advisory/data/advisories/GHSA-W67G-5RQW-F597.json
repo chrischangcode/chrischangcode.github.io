@@ -3,7 +3,7 @@
   "id": "GHSA-W67G-5RQW-F597",
   "type": "aks-vhd-security-advisory",
   "severity": "Medium",
-  "updated": "2026-11-23T19:04:09Z",
+  "updated": "2026-11-30T20:11:19Z",
   "references": [
     "https://nvd.nist.gov/vuln/detail/GHSA-W67G-5RQW-F597",
     "https://ubuntu.com/security/GHSA-W67G-5RQW-F597",

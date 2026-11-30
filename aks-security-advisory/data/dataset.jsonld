@@ -20,7 +20,7 @@
     "node image",
     "vulnerability"
   ],
-  "dateModified": "2026-11-23T19:05:50Z",
+  "dateModified": "2026-11-30T20:13:20Z",
   "encodingFormat": "application/json",
   "distribution": [
     {
@@ -47,21 +47,21 @@
       "name": "data/glossary.json",
       "contentUrl": "https://chrischangcode.github.io/aks-security-advisory/data/glossary.json",
       "encodingFormat": "application/json",
-      "contentSize": 13853
+      "contentSize": 13854
     },
     {
       "@type": "DataDownload",
       "name": "data/index-slim.json",
       "contentUrl": "https://chrischangcode.github.io/aks-security-advisory/data/index-slim.json",
       "encodingFormat": "application/json",
-      "contentSize": 1749229
+      "contentSize": 1771323
     },
     {
       "@type": "DataDownload",
       "name": "data/index.json",
       "contentUrl": "https://chrischangcode.github.io/aks-security-advisory/data/index.json",
       "encodingFormat": "application/json",
-      "contentSize": 52003479
+      "contentSize": 37907276
     },
     {
       "@type": "DataDownload",

@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "type": "aks-vhd-feed-manifest",
-  "generated": "2026-11-23T19:05:51Z",
+  "generated": "2026-11-30T20:13:21Z",
   "data_root": ".",
   "count": 14,
   "endpoints": [
     {
       "path": "advisories/",
       "kind": "collection",
-      "files": 24225,
-      "bytes": 366138166,
+      "files": 24449,
+      "bytes": 333807653,
       "media_type": "application/json",
       "schema_version": "2.0",
       "optional": false,
@@ -18,8 +18,8 @@
     {
       "path": "advisory-pages/",
       "kind": "collection",
-      "files": 24225,
-      "bytes": 188968277,
+      "files": 24449,
+      "bytes": 171272213,
       "media_type": "text/html",
       "schema_version": "1.0",
       "optional": true,
@@ -28,8 +28,8 @@
     {
       "path": "by-package/",
       "kind": "collection",
-      "files": 587,
-      "bytes": 17935087,
+      "files": 592,
+      "bytes": 14026563,
       "media_type": "application/json",
       "schema_version": "1.0",
       "optional": true,
@@ -39,7 +39,7 @@
       "path": "by-release/",
       "kind": "collection",
       "files": 29,
-      "bytes": 85620589,
+      "bytes": 64237721,
       "media_type": "application/json",
       "schema_version": "1.0",
       "optional": true,
@@ -64,7 +64,7 @@
     {
       "path": "glossary.json",
       "kind": "document",
-      "bytes": 13853,
+      "bytes": 13854,
       "media_type": "application/json",
       "schema_version": "2.0",
       "optional": true
@@ -72,25 +72,25 @@
     {
       "path": "index-slim.json",
       "kind": "document",
-      "bytes": 1749229,
+      "bytes": 1771323,
       "media_type": "application/json",
       "schema_version": "1.0",
       "optional": true,
-      "entries": 24225
+      "entries": 24449
     },
     {
       "path": "index.json",
       "kind": "document",
-      "bytes": 52003479,
+      "bytes": 37907276,
       "media_type": "application/json",
       "schema_version": "2.0",
       "optional": false,
-      "entries": 24225
+      "entries": 24449
     },
     {
       "path": "llms.txt",
       "kind": "document",
-      "bytes": 12326,
+      "bytes": 12327,
       "media_type": "text/plain",
       "schema_version": "1.0",
       "optional": true
@@ -125,7 +125,7 @@
     {
       "path": "sitemap.xml",
       "kind": "document",
-      "bytes": 7071960,
+      "bytes": 7137440,
       "media_type": "application/xml",
       "schema_version": "1.0",
       "optional": true
