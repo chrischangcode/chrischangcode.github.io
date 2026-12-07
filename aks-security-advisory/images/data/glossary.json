@@ -16,14 +16,14 @@
     "counts": {
       "per_tag": 3419,
       "target_union": 0,
-      "target_unattributed": 80
+      "target_unattributed": 99
     },
     "shares": {
-      "per_tag": 0.9771,
+      "per_tag": 0.9719,
       "target_union": 0.0,
-      "target_unattributed": 0.0229
+      "target_unattributed": 0.0281
     },
-    "total": 3499
+    "total": 3518
   },
   "comparability": {
     "labels": {
@@ -69,14 +69,14 @@
       "absent_from_all_k8s_reports": "The image reference does not appear in any per-Kubernetes-version scan report. This is the only claim made about an unmapped image."
     },
     "counts": {
-      "k8s_exact": 578,
-      "k8s_repo_tagskew": 1424,
+      "k8s_exact": 574,
+      "k8s_repo_tagskew": 1428,
       "k8s_registry_variant": 293,
       "k8s_unmapped": 1124
     },
     "shares": {
-      "k8s_exact": 0.1691,
-      "k8s_repo_tagskew": 0.4165,
+      "k8s_exact": 0.1679,
+      "k8s_repo_tagskew": 0.4177,
       "k8s_registry_variant": 0.0857,
       "k8s_unmapped": 0.3288
     },
@@ -94,16 +94,16 @@
       "disputed": "The computed diff and the upstream mitigated list disagree for this CVE. The feed records both signals (in_computed / in_upstream) rather than silently choosing one."
     },
     "counts": {
-      "computed": 16427,
+      "computed": 16449,
       "upstream": 0,
-      "disputed": 1277
+      "disputed": 1283
     },
     "shares": {
-      "computed": 0.9279,
+      "computed": 0.9276,
       "upstream": 0.0,
-      "disputed": 0.0721
+      "disputed": 0.0724
     },
-    "total": 17704
+    "total": 17732
   },
   "presentation_state": {
     "labels": {
@@ -134,5 +134,5 @@
       "image_current": "From a continuously-rescanned per-image report. Drifts ahead of the frozen snapshots, so it is never blended with them."
     }
   },
-  "generated": "2026-11-30T20:14:38Z"
+  "generated": "2026-12-07T20:39:06Z"
 }

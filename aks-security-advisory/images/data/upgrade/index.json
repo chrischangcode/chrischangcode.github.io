@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "type": "aks-release-upgrade-index",
-  "generated": "2026-11-30T20:14:38Z",
+  "generated": "2026-12-07T20:39:06Z",
   "basis": "release_history",
   "to_release": "v20261025",
   "count": 4,
@@ -67,8 +67,8 @@
       "release_gap": 1,
       "summary": {
         "fixed": 35,
-        "partially_fixed": 162,
-        "still_present": 276,
+        "partially_fixed": 167,
+        "still_present": 364,
         "new_in_latest": 65
       },
       "file": "v20261011.json"
