@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "type": "aks-release-upgrade-index",
-  "generated": "2026-12-07T20:39:06Z",
+  "generated": "2026-12-15T02:45:29Z",
   "basis": "release_history",
   "to_release": "v20261025",
   "count": 4,

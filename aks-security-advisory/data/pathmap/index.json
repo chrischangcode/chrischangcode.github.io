@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "type": "aks-vhd-pathmap-index",
-  "generated": "2026-12-07T20:37:29Z",
+  "generated": "2026-12-15T02:44:15Z",
   "default_lineage": "AKSAzureLinuxV3/gen2",
   "lineages": {
     "AKSAzureLinuxV3/cvmgen2": "azurelinux-3.0",
@@ -46,8 +46,8 @@
       "key": "ubuntu-focal",
       "os_family": "ubuntu",
       "release": "focal",
-      "path_count": 1890,
-      "package_count": 179
+      "path_count": 1778,
+      "package_count": 172
     },
     {
       "key": "ubuntu-jammy",
